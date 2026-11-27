@@ -164,16 +164,28 @@ node tests/test_economics.cjs
 
 ---
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**用 ChatGPT 做出可交付服务的开源教程：含章节、服务包、提示词和计划。非官方，不承诺收益。**
+**用 ChatGPT 赚钱保姆级攻略：34 章教程、10 个服务包、64 套提示词、7/30 天计划，从零到第一份可交付服务。不承诺收益，非 OpenAI 官方。**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读](https://aipmandy.github.io/chatgpt-income-handbook/) · [仓库](https://github.com/AIPMAndy/chatgpt-income-handbook)
-- 联系：微信 `AIPMAndy`（备注「ChatGPT赚钱」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/chatgpt-income-handbook/) · [GitHub 仓库](https://github.com/AIPMAndy/chatgpt-income-handbook)
+- 联系：微信 `AIPMAndy`（备注「chatgpt-income-handbook」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**用 ChatGPT 赚钱保姆级攻略：34 章教程、10 个服务包、64 套提示词、7/30 天计划，从零到第一份可交付服务。不承诺收益，非 OpenAI 官方。
+
+**包含什么？**主要模块：苹果风品牌首页 / 专业手册 / 实操工作台（2026-10-29）、v4.0 网站体验升级（2026-10-22）、v2.2 对抗式审核：从“看起来赚钱”到可复核的商业流程、v2.0 新增：真的可以照着跑一次商业交付、先看这一段、导览。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/chatgpt-income-handbook/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 
 ## 常见问题 FAQ
