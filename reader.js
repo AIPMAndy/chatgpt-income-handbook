@@ -31,3 +31,27 @@ $('copyWechatSide').addEventListener('click',copyWechat);$('copyWechatBottom').a
 window.addEventListener('popstate',()=>show(getChapterId(),false));
 show(getChapterId(),false);
 })();
+// A return path for visitors arriving from the English exercise.
+(() => {
+  if(typeof document==='undefined' || typeof location==='undefined')return;
+  const params=new URLSearchParams(location.search);
+  if(params.get('from')!=='en' || document.getElementById('ui-language'))return;
+  const example=params.get('example');
+  const home='index.html?lang=en'+(/^[1-9]$/.test(example)?'&example='+example:'');
+  const nav=document.createElement('nav');
+  nav.lang='en';
+  nav.className='exercise-return';
+  nav.setAttribute('aria-label','Return to English exercise');
+  nav.style.cssText='display:block;position:static;box-sizing:border-box;width:100%;height:auto;padding:14px 5% 4px;background:#f1f5fa;color:#182a42;text-align:left;font:15px/1.55 system-ui,sans-serif';
+  const title=document.createElement('strong');
+  title.textContent="34 lessons · Chinese original";
+  nav.append(title,document.createElement('br'),"Choose a chapter from the list or use the previous and next links to read in order.",document.createElement('br'));
+  for(const [id,text] of [['guide-map','← Contents'],['main','Back to exercise']]){
+    const a=document.createElement('a');
+    a.href=home+'#'+id;
+    a.textContent=text;
+    a.style.cssText='display:inline-flex;align-items:center;min-height:44px;margin-right:18px;color:#174889;text-decoration:underline;font:600 14px/1.5 system-ui,sans-serif';
+    nav.append(a);
+  }
+  document.body.prepend(nav);
+})();

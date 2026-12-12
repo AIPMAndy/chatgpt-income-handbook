@@ -133,3 +133,36 @@ $('#sourcesGrid').innerHTML=D.sources.map(x=>`<a class="source-card" href="${esc
  $('#closeDialog').addEventListener('click',()=>$('#lessonDialog').close());$('#lessonDialog').addEventListener('click',e=>{if(e.target===$('#lessonDialog'))$('#lessonDialog').close();});
  renderOffers();renderLessons();renderPrompts();renderPlan();renderFaq();
 })();
+
+// A return path for visitors arriving from the English exercise.
+(() => {
+  if(typeof document==='undefined' || typeof location==='undefined')return;
+  const params=new URLSearchParams(location.search);
+  if(params.get('from')!=='en' || document.getElementById('ui-language'))return;
+  const example=params.get('example');
+  const home='index.html?lang=en'+(/^[1-9]$/.test(example)?'&example='+example:'');
+  const nav=document.createElement('nav');
+  nav.lang='en';
+  nav.className='exercise-return';
+  nav.setAttribute('aria-label','Return to English exercise');
+  nav.style.cssText='display:block;position:static;box-sizing:border-box;width:100%;height:auto;padding:14px 5% 4px;background:#f1f5fa;color:#182a42;text-align:left;font:15px/1.55 system-ui,sans-serif';
+  const title=document.createElement('strong');
+  title.textContent="Workbench · Chinese original";
+  nav.append(title,document.createElement('br'),"Choose your skill, weekly hours and experience to get a service suggestion. Use the calculator to test a price.",document.createElement('br'));
+  for(const [id,text] of [['guide-map','← Contents'],['main','Back to exercise']]){
+    const a=document.createElement('a');
+    a.href=home+'#'+id;
+    a.textContent=text;
+    a.style.cssText='display:inline-flex;align-items:center;min-height:44px;margin-right:18px;color:#174889;text-decoration:underline;font:600 14px/1.5 system-ui,sans-serif';
+    nav.append(a);
+  }
+  document.body.prepend(nav);
+  for(const [id,labels] of Object.entries({
+    finderSkill:['Content and writing','Careers and hiring','Sales and support','Data and technology'],
+    finderTime:['3–5 hours','6–12 hours','Over 12 hours'],
+    finderExperience:['No, start with a sample','Yes, I have clients']
+  })){
+    const el=document.getElementById(id);
+    if(el)Array.from(el.options).forEach((o,i)=>{o.lang='en';o.textContent=labels[i]});
+  }
+})();
