@@ -29,7 +29,7 @@ def main() -> None:
     links = 0
     with fitz.open(PDF) as book:
         assert 40 <= book.page_count <= 250, f"Unexpected page count: {book.page_count}"
-        assert "AI 酋长 Andy" in book.metadata.get("author", ""), "PDF author missing"
+        assert "AI酋长Andy" in book.metadata.get("author", ""), "PDF author missing"
         for idx, page in enumerate(book):
             txt = page.get_text("text")
             extracted.append(txt)

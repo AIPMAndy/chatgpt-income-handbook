@@ -82,7 +82,7 @@ def source_section(path: Path, serial: int) -> str:
 
 STYLE = r"""
 @page { size:A4; margin:19mm 19mm 20mm 19mm;
-  @bottom-left { content:"AI 酋长 Andy  /  独立开源知识"; font:8pt "Noto Sans CJK SC",sans-serif; color:#7c8796; }
+  @bottom-left { content:"AI酋长Andy  /  独立开源知识"; font:8pt "Noto Sans CJK SC",sans-serif; color:#7c8796; }
   @bottom-right { content:counter(page); font:9pt sans-serif; color:#7c8796; }
 }
 @page:first { @bottom-left {content:none;} @bottom-right {content:none;} }
@@ -163,7 +163,7 @@ def main() -> None:
     document = (
         '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
         '<title>ChatGPT 商业实践手册｜34章开源攻略</title>'
-        '<meta name="author" content="AI 酋长 Andy / 星觉科技">'
+        '<meta name="author" content="AI酋长Andy / 星觉科技">'
         '<meta name="description" content="34章教程、交付SOP、教学模拟、案例证据和公开模板">'
         '<meta name="keywords" content="ChatGPT, AI, 商业实践, AI酋长Andy, 星觉科技">'
         '<style>'
@@ -177,7 +177,7 @@ def main() -> None:
         '<p class="note">34 章源文档驱动的完整教程，附服务 SOP、演示案例、'
         '交付质量与隐私规则、官方资料入口、行动计划和开放模板。'
         '模拟案例均为教学，不是客户真实交易；不提供收入承诺。</p>'
-        '<div class="contacts"><strong>AI 酋长 Andy</strong> · 星觉科技<br>'
+        '<div class="contacts"><strong>AI酋长Andy</strong> · 星觉科技<br>'
         '微信：AIPMAndy · <a href="https://metaver.vip/">个人官网</a> · '
         '<a href="https://www.a6no1.cn/">公司官网</a><br>'
         '<a href="https://metaver.vip/services">咨询与陪跑服务</a> · '
