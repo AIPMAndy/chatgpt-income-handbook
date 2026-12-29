@@ -58,7 +58,9 @@ class StudioUXTests(unittest.TestCase):
     def test_reader_does_not_import_external_script(self):
         html=parse('handbook.html')
         for tag,attrs in html:
-            if tag=='script': self.assertIn(attrs.get('src'), ['data/catalog.js','reader.js'])
+            if tag=='script':
+                if attrs=={'type':'application/ld+json'}: continue
+                self.assertIn(attrs.get('src'), ['data/catalog.js','reader.js'])
         reader=(ROOT/'reader.js').read_text(encoding='utf-8')
         for prohibited in ['fetch(', 'XMLHttpRequest', 'sendBeacon(', 'eval(']:
             self.assertNotIn(prohibited,reader)
