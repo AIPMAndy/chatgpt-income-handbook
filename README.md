@@ -164,6 +164,14 @@ node tests/test_economics.cjs
 
 ---
 
+## 一次可核对的练习
+
+**咖啡店只给了营业时间，能让 ChatGPT 补上退款时限吗？** 不能。只把店方确认过的内容写入问答表，给每条答案标上出处。缺少依据的退款时限应留空，交给门店确认。
+
+[按步骤核对](practice-example.md) · [读取输入和预期结果](practice-example.json) · [网页练习](https://aipmandy.github.io/chatgpt-income-handbook/?lang=zh&example=1#exercise)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
